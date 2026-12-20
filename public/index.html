@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#112239">
+<title>Smart Workshop</title>
+<link rel="stylesheet" href="/workshop.css">
+<script type="module" src="/workshop.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside>
+  <div class="brand"><div class="mark" aria-hidden="true">W</div><div>Smart Workshop<small>Repair management</small></div></div>
+  <nav aria-label="Workshop">
+    <button data-page="dashboard"><span aria-hidden="true">▦</span>Dashboard</button>
+    <button data-page="customers"><span aria-hidden="true">♙</span>Customers &amp; vehicles</button>
+    <button data-page="bookings"><span aria-hidden="true">▤</span>Bookings &amp; intake</button>
+    <button data-page="jobs"><span aria-hidden="true">▣</span>Job cards</button>
+  </nav>
+  <div class="workspace"><span class="workspace-icon" aria-hidden="true">D</span><div>Demo workshop<small>Sample data workspace</small></div></div>
+</aside>
+<div class="shell">
+  <header><span>Workshop operations</span><span class="demo">Local demo</span></header>
+  <main id="main" tabindex="-1"></main>
+</div>
+<p id="feedback" role="status"></p>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

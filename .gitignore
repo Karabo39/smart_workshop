@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+
+# Source requirements and generated distribution package
+SMART WORSHOP SYSTEM_BRD_V1 - WEBPORTAL.docx
+Smart_Workshop_Technical_Specification_v1.0.docx
+smart-workshop-source.zip
